@@ -1,4 +1,4 @@
-[https://theterraanhung.com.vn/chung-cu-the-terra-an-hung/](chung cư the terra an hưng) nằm trong tổ hợp dự án The Terra – An Hưng của chủ đầu tư Văn Phú ở đường Tố Hữu có quy mô diện tích 35.574 m2 được thiết kế đồng bộ, hiện đại bao gồm 3 tòa nhà hỗn hợp căn hộ và thương mại dịch vụ cao 45 tầng, 2 tầng hầm và 3 tầng nổi chỉ dành cho đỗ xe.
+[chung cư the terra an hưng](https://theterraanhung.com.vn/chung-cu-the-terra-an-hung/) nằm trong tổ hợp dự án The Terra – An Hưng của chủ đầu tư Văn Phú ở đường Tố Hữu có quy mô diện tích 35.574 m2 được thiết kế đồng bộ, hiện đại bao gồm 3 tòa nhà hỗn hợp căn hộ và thương mại dịch vụ cao 45 tầng, 2 tầng hầm và 3 tầng nổi chỉ dành cho đỗ xe.
 
 MỞ BÁN CHUNG CƯ THE TERRA AN HƯNG HÀ ĐÔNG
 
@@ -42,13 +42,13 @@ mặt bằng tòa v3 chung cư the terra an hưng tầng 13-33
 
 Mặt bằng Tòa V3 Chung Cư The Terra An Hưng
 
-Các căn hộ tại Chung Cư [https://theterraanhung.com.vn](the terra an hưng) được thiết kế với nhiều loại diện tích khác nhau đáp ứng đầy đủ nhu cầu sử dụng của quý khách hàng. Mỗi căn hộ đều được bố trí không gian phòng hợp lý giúp gia chủ có cảm giác thoải mái, và ấm cúng.
+Các căn hộ tại Chung Cư [the terra an hưng](https://theterraanhung.com.vn) được thiết kế với nhiều loại diện tích khác nhau đáp ứng đầy đủ nhu cầu sử dụng của quý khách hàng. Mỗi căn hộ đều được bố trí không gian phòng hợp lý giúp gia chủ có cảm giác thoải mái, và ấm cúng.
 
 Đặc biệt, Chung Cư The Terra An Hưng còn được chủ đầu tư cho ra mắt dòng sản phẩm căn hộ Dual Key ( mẫu căn hộ 2 chìa khóa) được thiết kế một mặt sàn chia thành 2 căn hộ sử dụng 2 cửa khác nhau, mẫu căn hộ này đặc biệt phù hợp với gia đình nhiều thế hệ.
 
 Các khoảng không gian được sắp xếp vô cùng hợp lý, linh hoạt, căn hộ dual key được sử dụng vừa ở, vừa làm văn phòng hoặc vừa ở, vừa kinh doanh.
 
-Mỗi [https://theterraanhung.com.vn/dual-key-the-terra-an-hung-thoi-nam-cham-moi-cua-bat-dong-san-khu-tay-ha-noi/](căn hộ dual key) có đầy đủ phòng khách, phòng ngủ, phòng bếp… riêng biệt. Đó chính là sự tự do nhưng vẫn đảm bảo được sự gắn kết giữa các thành viên trong gia đình “Không ở chung nhưng cần ở gần” – một phong cách sống thiết thực trong cuộc sống hiện đại.
+Mỗi [căn hộ dual key](https://theterraanhung.com.vn/dual-key-the-terra-an-hung-thoi-nam-cham-moi-cua-bat-dong-san-khu-tay-ha-noi/) có đầy đủ phòng khách, phòng ngủ, phòng bếp… riêng biệt. Đó chính là sự tự do nhưng vẫn đảm bảo được sự gắn kết giữa các thành viên trong gia đình “Không ở chung nhưng cần ở gần” – một phong cách sống thiết thực trong cuộc sống hiện đại.
 
 thiết kế chung cư the terra an hưng
 
@@ -113,4 +113,4 @@ sân chơi the terra an hưng
 
 gym the terra an hưng
 GIÁ BÁN VÀ TIẾN ĐỘ THANH TOÁN
-Xem thêm:>> [https://theterraanhung.com.vn/gia-ban-chung-cu-the-terra-an-hung/](giá bán terra an hưng)
+Xem thêm:>> [giá bán terra an hưng](https://theterraanhung.com.vn/gia-ban-chung-cu-the-terra-an-hung/)
